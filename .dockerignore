@@ -1,0 +1,6 @@
+.git
+__pycache__
+*.zip
+news_cache*
+news_translation*
+news_pdf_cache*

@@ -1,0 +1,5 @@
+__pycache__/
+news_cache*
+news_translation*
+news_pdf_cache*/
+.env

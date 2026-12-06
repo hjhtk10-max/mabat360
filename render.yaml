@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: mabat360
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    dockerfilePath: ./Dockerfile
